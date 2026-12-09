@@ -1,0 +1,115 @@
++---------------------------------+----------+-----------+-------------+
+| path                            | username | groupname | permissions |
++---------------------------------+----------+-----------+-------------+
+| /bin/chage                      | root     | shadow    | G           |
+| /bin/chfn                       | root     | root      | S           |
+| /bin/chsh                       | root     | root      | S           |
+| /bin/crontab                    | root     | crontab   | G           |
+| /bin/expiry                     | root     | shadow    | G           |
+| /bin/fusermount                 | root     | root      | S           |
+| /bin/fusermount3                | root     | root      | S           |
+| /bin/gpasswd                    | root     | root      | S           |
+| /bin/mount                      | root     | root      | S           |
+| /bin/newgrp                     | root     | root      | S           |
+| /bin/passwd                     | root     | root      | S           |
+| /bin/sg                         | root     | root      | S           |
+| /bin/ssh-agent                  | root     | _ssh      | G           |
+| /bin/su                         | root     | root      | S           |
+| /bin/su-rs                      | root     | root      | S           |
+| /bin/sudo                       | root     | root      | S           |
+| /bin/sudo-rs                    | root     | root      | S           |
+| /bin/sudo.ws                    | root     | root      | S           |
+| /bin/sudoedit                   | root     | root      | S           |
+| /bin/sudoedit-rs                | root     | root      | S           |
+| /bin/umount                     | root     | root      | S           |
+| /sbin/pam_extrausers_chkpwd     | root     | shadow    | G           |
+| /sbin/unix_chkpwd               | root     | shadow    | G           |
+| /usr/bin/chage                  | root     | shadow    | G           |
+| /usr/bin/chfn                   | root     | root      | S           |
+| /usr/bin/chsh                   | root     | root      | S           |
+| /usr/bin/crontab                | root     | crontab   | G           |
+| /usr/bin/expiry                 | root     | shadow    | G           |
+| /usr/bin/fusermount             | root     | root      | S           |
+| /usr/bin/fusermount3            | root     | root      | S           |
+| /usr/bin/gpasswd                | root     | root      | S           |
+| /usr/bin/mount                  | root     | root      | S           |
+| /usr/bin/newgrp                 | root     | root      | S           |
+| /usr/bin/passwd                 | root     | root      | S           |
+| /usr/bin/sg                     | root     | root      | S           |
+| /usr/bin/ssh-agent              | root     | _ssh      | G           |
+| /usr/bin/su                     | root     | root      | S           |
+| /usr/bin/su-rs                  | root     | root      | S           |
+| /usr/bin/sudo                   | root     | root      | S           |
+| /usr/bin/sudo-rs                | root     | root      | S           |
+| /usr/bin/sudo.ws                | root     | root      | S           |
+| /usr/bin/sudoedit               | root     | root      | S           |
+| /usr/bin/sudoedit-rs            | root     | root      | S           |
+| /usr/bin/umount                 | root     | root      | S           |
+| /usr/sbin/pam_extrausers_chkpwd | root     | shadow    | G           |
+| /usr/sbin/unix_chkpwd           | root     | shadow    | G           |
++---------------------------------+----------+-----------+-------------+
++--------------+------------------------------------------------------------------+
+| path         | sha256                                                           |
++--------------+------------------------------------------------------------------+
+| /etc/passwd  | 7b4a23594cef96fb00882261c64d1a80718fcde392ae54b8b30a01d5e6db0967 |
+| /etc/shadow  | 6895abc96ef29166eb0af267f63066f7b77f246c7139b7604d8fadcb970530fc |
+| /etc/sudoers | 5bac27ce5ff1a78ace8f3ef81bfd60cbd44810ac3f3d280da9d7649fe90c18f8 |
++--------------+------------------------------------------------------------------+
++---------------+---------+--------------+--------+--------------------+
+| name          | size    | used_by      | status | address            |
++---------------+---------+--------------+--------+--------------------+
+| ac            | 16384   | -            | Live   | 0xffffffffc0609000 |
+| autofs4       | 45056   | -            | Live   | 0xffffffffc0645000 |
+| battery       | 20480   | -            | Live   | 0xffffffffc064d000 |
+| br_netfilter  | 28672   | -            | Live   | 0xffffffffc0641000 |
+| bridge        | 286720  | br_netfilter | Live   | 0xffffffffc0612000 |
+| ip_set        | 53248   | xt_set       | Live   | 0xffffffffc0709000 |
+| ip_tables     | 28672   | -            | Live   | 0xffffffffc060a000 |
+| irqbypass     | 16384   | kvm          | Live   | 0xffffffffc0640000 |
+| kvm           | 1007616 | kvm_intel    | Live   | 0xffffffffc064f000 |
+| kvm_intel     | 368640  | -            | Live   | 0xffffffffc06ce000 |
+| llc           | 12288   | bridge,stp   | Live   | 0xffffffffc060f000 |
+| nft_compat    | 16384   | -            | Live   | 0xffffffffc0707000 |
+| sch_fq_codel  | 20480   | -            | Live   | 0xffffffffc064a000 |
+| stp           | 12288   | bridge       | Live   | 0xffffffffc0611000 |
+| tun           | 53248   | -            | Live   | 0xffffffffc0600000 |
+| xfrm_algo     | 16384   | xfrm_user    | Live   | 0xffffffffc060e000 |
+| xfrm_user     | 53248   | -            | Live   | 0xffffffffc0711000 |
+| xt_MASQUERADE | 16384   | -            | Live   | 0xffffffffc071a000 |
+| xt_addrtype   | 12288   | -            | Live   | 0xffffffffc0610000 |
+| xt_conntrack  | 12288   | -            | Live   | 0xffffffffc06cd000 |
+| xt_set        | 20480   | -            | Live   | 0xffffffffc070f000 |
++---------------+---------+--------------+--------+--------------------+
++-------+-------+------------+------------+-----------------+----------------------------+--------------------+-------------------+------+
+| uid   | gid   | uid_signed | gid_signed | username        | description                | directory          | shell             | uuid |
++-------+-------+------------+------------+-----------------+----------------------------+--------------------+-------------------+------+
+| 0     | 0     | 0          | 0          | root            | root                       | /root              | /bin/bash         |      |
+| 1     | 1     | 1          | 1          | daemon          | daemon                     | /usr/sbin          | /usr/sbin/nologin |      |
+| 2     | 2     | 2          | 2          | bin             | bin                        | /bin               | /usr/sbin/nologin |      |
+| 3     | 3     | 3          | 3          | sys             | sys                        | /dev               | /usr/sbin/nologin |      |
+| 4     | 65534 | 4          | 65534      | sync            | sync                       | /bin               | /bin/sync         |      |
+| 5     | 60    | 5          | 60         | games           | games                      | /usr/games         | /usr/sbin/nologin |      |
+| 6     | 12    | 6          | 12         | man             | man                        | /var/cache/man     | /usr/sbin/nologin |      |
+| 7     | 7     | 7          | 7          | lp              | lp                         | /var/spool/lpd     | /usr/sbin/nologin |      |
+| 8     | 8     | 8          | 8          | mail            | mail                       | /var/mail          | /usr/sbin/nologin |      |
+| 9     | 9     | 9          | 9          | news            | news                       | /var/spool/news    | /usr/sbin/nologin |      |
+| 10    | 10    | 10         | 10         | uucp            | uucp                       | /var/spool/uucp    | /usr/sbin/nologin |      |
+| 13    | 13    | 13         | 13         | proxy           | proxy                      | /bin               | /usr/sbin/nologin |      |
+| 33    | 33    | 33         | 33         | www-data        | www-data                   | /var/www           | /usr/sbin/nologin |      |
+| 34    | 34    | 34         | 34         | backup          | backup                     | /var/backups       | /usr/sbin/nologin |      |
+| 38    | 38    | 38         | 38         | list            | Mailing List Manager       | /var/list          | /usr/sbin/nologin |      |
+| 39    | 39    | 39         | 39         | irc             | ircd                       | /run/ircd          | /usr/sbin/nologin |      |
+| 42    | 65534 | 42         | 65534      | _apt            |                            | /nonexistent       | /usr/sbin/nologin |      |
+| 100   | 101   | 100        | 101        | syslog          |                            | /nonexistent       | /usr/sbin/nologin |      |
+| 101   | 103   | 101        | 103        | landscape       |                            | /var/lib/landscape | /usr/sbin/nologin |      |
+| 985   | 65534 | 985        | 65534      | sshd            | sshd user                  | /run/sshd          | /usr/sbin/nologin |      |
+| 987   | 987   | 987        | 987        | polkitd         | User for polkitd           | /                  | /usr/sbin/nologin |      |
+| 988   | 988   | 988        | 988        | _chrony         | Chrony Daemon              | /var/lib/chrony    | /usr/sbin/nologin |      |
+| 989   | 989   | 989        | 989        | systemd-resolve | systemd Resolver           | /                  | /usr/sbin/nologin |      |
+| 995   | 995   | 995        | 995        | messagebus      | System Message Bus         | /nonexistent       | /usr/sbin/nologin |      |
+| 996   | 996   | 996        | 996        | dhcpcd          | DHCP Client Daemon         | /usr/lib/dhcpcd    | /bin/false        |      |
+| 998   | 998   | 998        | 998        | systemd-network | systemd Network Management | /                  | /usr/sbin/nologin |      |
+| 1000  | 1000  | 1000       | 1000       | lhammon9        |                            | /home/lhammon9     | /bin/bash         |      |
+| 1001  | 1001  | 1001       | 1001       | labuser         |                            | /home/labuser      | /bin/bash         |      |
+| 65534 | 65534 | 65534      | 65534      | nobody          | nobody                     | /nonexistent       | /usr/sbin/nologin |      |
++-------+-------+------------+------------+-----------------+----------------------------+--------------------+-------------------+------+

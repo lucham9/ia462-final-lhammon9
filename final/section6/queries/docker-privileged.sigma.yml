@@ -1,0 +1,23 @@
+title: Docker Privileged Container Execution
+id: 8e9e495b-22bb-4ef5-98dc-66a98050df95
+status: experimental
+description: Detects Docker containers started with privileged access.
+author: IA462 Midterm
+date: 2026-11-23
+logsource:
+    category: process_creation
+    product: linux
+detection:
+    selection:
+        CommandLine|contains|all:
+            - 'docker'
+            - 'run'
+            - '--privileged'
+    condition: selection
+fields:
+    - CommandLine
+falsepositives:
+    - Authorized administrator testing
+level: high
+tags:
+    - attack.privilege_escalation

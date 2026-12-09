@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"             # change if your requirements live elsewhere
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+
+  - package-ecosystem: "docker"
+    directory: "/"             # change if your Dockerfile is in a subdir
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+
+  - package-ecosystem: "github-actions"
+    directory: "/"             # so Dependabot scans workflow actions
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
