@@ -1,0 +1,8 @@
+WARNING: Skipping tlog verification is an insecure practice that lacks transparency and auditability verification for the signature.
+
+Verification for localhost:5001/ia462-final@sha256:ed04648451e23e0834504bc997f7043d5e404e024136f9c56934d18c1c500527 --
+The following checks were performed on each of these signatures:
+  - The cosign claims were validated
+  - The signatures were verified against the specified public key
+
+[{"critical":{"identity":{"docker-reference":"localhost:5001/ia462-final"},"image":{"docker-manifest-digest":"sha256:ed04648451e23e0834504bc997f7043d5e404e024136f9c56934d18c1c500527"},"type":"cosign container image signature"},"optional":null}]

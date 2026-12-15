@@ -1,0 +1,702 @@
+﻿[
+    {
+        "TimeCreated":  "\/Date(1796783966294)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:25.087\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966294)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:25.079\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966294)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:25.016\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.961\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.954\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.953\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.953\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.953\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.849\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.849\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.715\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.698\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.676\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.613\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.554\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.546\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.546\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.541\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.541\r\nProcessGuid: {1fe04a19-8302-6b18-a901-000000006900}\r\nProcessId: 19940\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.541\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.439\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966293)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.438\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.334\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.334\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.231\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.231\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.071\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:24.053\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.970\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.962\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.949\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.941\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.928\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966292)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.928\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966291)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.824\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966291)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.824\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966291)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.824\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966291)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.724\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966291)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.720\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783966291)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.719\r\nProcessGuid: {1fe04a19-8302-6b18-a901-000000006900}\r\nProcessId: 19940\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965278)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.590\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965278)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.559\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965278)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.516\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965278)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.475\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965278)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.435\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965278)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.416\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965278)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.415\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965277)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.313\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965277)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.310\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783965277)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.309\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.191\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.159\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.107\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.067\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.005\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.001\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:23.001\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.908\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.908\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.905\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.904\r\nProcessGuid: {1fe04a19-8302-6b18-a901-000000006900}\r\nProcessId: 19940\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.900\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964264)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.770\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.668\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.585\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.548\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.505\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.423\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.393\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.305\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.263\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.241\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.223\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.201\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964263)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.187\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783964100)\/",
+        "Id":  5,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Process terminated:\r\nRuleName: -\r\nUtcTime: 2026-12-09 02:39:24.100\r\nProcessGuid: {1fe04a19-bf3d-6b18-3617-000000006900}\r\nProcessId: 24232\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.084\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.084\r\nProcessGuid: {1fe04a19-8302-6b18-a901-000000006900}\r\nProcessId: 19940\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.083\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.083\r\nProcessGuid: {1fe04a19-8302-6b18-a901-000000006900}\r\nProcessId: 19940\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.083\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:22.081\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.865\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.797\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.777\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.777\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.777\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.777\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.675\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963235)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.673\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.572\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.569\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.429\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.345\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.268\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.268\r\nProcessGuid: {1fe04a19-8302-6b18-a901-000000006900}\r\nProcessId: 19940\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.268\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.266\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 5353\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.264\r\nProcessGuid: {1fe04a19-8301-6b18-a601-000000006900}\r\nProcessId: 1476\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    },
+    {
+        "TimeCreated":  "\/Date(1796783963234)\/",
+        "Id":  3,
+        "ProviderName":  "Microsoft-Windows-Sysmon",
+        "LevelDisplayName":  "Information",
+        "Message":  "Network connection detected:\r\nRuleName: Usermode\r\nUtcTime: 2026-12-09 02:39:21.264\r\nProcessGuid: {1fe04a19-8302-6b18-a901-000000006900}\r\nProcessId: 19940\r\nImage: C:\\Users\\REDACTED-USER\\AppData\\Local\\Programs\\Opera GX\\opera.exe\r\nUser: REDACTED-HOST\\REDACTED-USER\r\nProtocol: udp\r\nInitiated: false\r\nSourceIsIpv6: false\r\nSourceIp: REDACTED\r\nSourceHostname: REDACTED\r\nSourcePort: 5353\r\nSourcePortName: -\r\nDestinationIsIpv6: false\r\nDestinationIp: REDACTED\r\nDestinationHostname: REDACTED\r\nDestinationPort: 35355\r\nDestinationPortName: -"
+    }
+]

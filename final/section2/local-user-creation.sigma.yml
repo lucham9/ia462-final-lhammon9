@@ -1,0 +1,16 @@
+title: Local User Account Creation
+status: experimental
+description: Detects the creation of a Windows user account.
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4720
+    condition: selection
+falsepositives:
+    - Authorized account administration
+level: medium
+tags:
+    - attack.persistence
+    - attack.t1136.001

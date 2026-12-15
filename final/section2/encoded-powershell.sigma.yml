@@ -1,0 +1,17 @@
+title: Encoded PowerShell Command
+status: experimental
+description: Detects PowerShell execution using encoded commands.
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|endswith: '\powershell.exe'
+        CommandLine|contains: '-EncodedCommand'
+    condition: selection
+falsepositives:
+    - Legitimate administrative scripts
+level: medium
+tags:
+    - attack.execution
+    - attack.t1059.001

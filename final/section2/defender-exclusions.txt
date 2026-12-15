@@ -1,0 +1,4 @@
+﻿Temporary application directory: C:\Users\REDACTED-USER\AppData\Local\IA462-TestApp-9fdc8a1e-3d61-43f4-af59-13ea3935d1f2
+Exclusion active: True
+Exclusion remaining: False
+
