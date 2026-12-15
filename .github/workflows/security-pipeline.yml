@@ -1,77 +1,297 @@
-name: Security Pipeline
+
+# IA 462 Final Project
+# All third-party actions pinned to full commit SHAs
+# Builds the hardened Alpine-based Flask application
+
+name: Security CI/CD Pipeline
 
 on:
   push:
+    branches: [main]
   pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
-  trivy-scan:
+
+  build:
+    name: Build Docker Image
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout
-        uses: actions/checkout@<PIN_FULL_SHA_FOR_CHECKOUT>
+        uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608
+        with:
+          persist-credentials: false
 
-      # Install Trivy (choose approach: action or binary)
-      # If using a third-party action, pin it by full SHA as well.
-      - name: Install Trivy
+      - name: Build hardened Alpine application
         run: |
-          sudo apt-get update
-          sudo apt-get install -y wget ca-certificates
-          TRIVY_VERSION="0.58.0"
-          wget -qO- https://github.com/aquasecurity/trivy/releases/download/v${TRIVY_VERSION}/trivy_${TRIVY_VERSION}_Linux-64bit.deb > trivy.deb
-          sudo apt-get install -y ./trivy.deb
-          trivy --version
+          docker build --pull \
+            --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
+            -t ia462-final:${GITHUB_SHA} \
+            -f final/section3/Dockerfile final/
 
-      - name: Trivy FS scan
+      - name: Verify operating system
         run: |
-          trivy fs --exit-code 1 --severity HIGH,CRITICAL --no-progress .
+          docker run --rm --network none \
+            ia462-final:${GITHUB_SHA} cat /etc/os-release
 
-  syft-sbom:
+      - name: Save Docker image
+        run: |
+          docker save ia462-final:${GITHUB_SHA} -o image.tar
+
+      - name: Upload image
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        with:
+          name: docker-image
+          path: image.tar
+          retention-days: 7
+
+  vulnerability-scan:
+    name: Vulnerability Scan (Trivy)
     runs-on: ubuntu-latest
+    needs: build
+
     steps:
-      - name: Checkout
-        uses: actions/checkout@<PIN_FULL_SHA_FOR_CHECKOUT>
+      - name: Download image
+        uses: actions/download-artifact@65a9edc5881444af0b9093a5e628f2fe47ea3b2e
+        with:
+          name: docker-image
 
-      - name: Install Syft
+      - name: Load image
+        run: docker load -i image.tar
+
+      - name: Trivy vulnerability scan
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25
+        with:
+          version: 'v0.76.2'
+          scan-type: image
+          image-ref: ia462-final:${{ github.sha }}
+          scanners: vuln
+          exit-code: '1'
+          ignore-unfixed: false
+          severity: 'CRITICAL,HIGH'
+          format: table
+          output: trivy-results.txt
+
+      - name: Display scan results
+        if: always()
         run: |
-          SYFT_VERSION="1.20.0"
-          curl -sSfL https://raw.githubusercontent.com/anchore/syft/main/install.sh | sh -s -- -b /usr/local/bin v${SYFT_VERSION}
-          syft --version
+          if [ -f trivy-results.txt ]; then
+            cat trivy-results.txt
+          fi
 
-      - name: Generate SBOM with Syft
-        run: |
-          syft . -o json=sbom.json -o spdx-json=sbom.spdx.json
+      - name: Upload vulnerability report
+        if: always()
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        with:
+          name: trivy-results
+          path: trivy-results.txt
 
-      - name: Upload SBOM artifacts
-        uses: actions/upload-artifact@<PIN_FULL_SHA_FOR_UPLOAD_ARTIFACT>
+  sbom:
+    name: Generate SBOM (Syft)
+    runs-on: ubuntu-latest
+    needs: build
+
+    steps:
+      - name: Download image
+        uses: actions/download-artifact@65a9edc5881444af0b9093a5e628f2fe47ea3b2e
+        with:
+          name: docker-image
+
+      - name: Load image
+        run: docker load -i image.tar
+
+      - name: Generate SPDX SBOM
+        uses: anchore/sbom-action@f8bdd1d8ac5e901a77a92f111440fdb1b593736b
+        with:
+          image: ia462-final:${{ github.sha }}
+          format: spdx-json
+          output-file: sbom.spdx.json
+          upload-artifact: false
+          upload-release-assets: false
+
+      - name: Generate CycloneDX SBOM
+        uses: anchore/sbom-action@f8bdd1d8ac5e901a77a92f111440fdb1b593736b
+        with:
+          image: ia462-final:${{ github.sha }}
+          format: cyclonedx-json
+          output-file: sbom.cyclonedx.json
+          upload-artifact: false
+          upload-release-assets: false
+
+      - name: Upload SBOM files
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
         with:
           name: sbom
           path: |
-            sbom.json
             sbom.spdx.json
+            sbom.cyclonedx.json
 
-  pip-audit:
+  dependency-audit:
+    name: Python Dependency Audit (pip-audit)
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout
-        uses: actions/checkout@<PIN_FULL_SHA_FOR_CHECKOUT>
+        uses: actions/checkout@8ade135a41bc03ea155e62e844d188df1ea18608
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@<PIN_FULL_SHA_FOR_SETUP_PYTHON>
+        uses: actions/setup-python@0a5c61591373683505ea898e09a3ea4f39ef2b9c
         with:
-          python-version: "3.11"
+          python-version: '3.14'
 
-      - name: Install dependencies for audit
-        run: |
-          python -m pip install -U pip
-          # Prefer locking file if you generated requirements.lock
-          if [ -f requirements.lock ]; then
-            pip install -r requirements.lock
-          elif [ -f requirements.txt ]; then
-            pip install -r requirements.txt
-          fi
+      - name: Install pip-audit
+        run: python -m pip install pip-audit==2.10.0
 
-      - name: Run pip-audit
+      - name: Audit direct dependencies
         run: |
-          python -m pip install -U pip-audit
-          pip-audit --strict --ignore-vuln 0
+          pip-audit -r final/requirements.txt \
+            --strict --no-deps \
+            --output audit-results.txt
+
+      - name: Audit hashed dependencies
+        if: always()
+        run: |
+          pip-audit -r final/requirements.lock \
+            --strict --require-hashes \
+            --output audit-lock-results.txt
+
+      - name: Upload dependency audit reports
+        if: always()
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        with:
+          name: pip-audit-results
+          path: |
+            audit-results.txt
+            audit-lock-results.txt
+
+  sign:
+    name: Sign Container Image (Cosign)
+    runs-on: ubuntu-latest
+    needs: [build, vulnerability-scan, sbom, dependency-audit]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+
+    outputs:
+      image-name: ${{ steps.publish.outputs.image-name }}
+      digest: ${{ steps.publish.outputs.digest }}
+
+    steps:
+      - name: Download approved image
+        uses: actions/download-artifact@65a9edc5881444af0b9093a5e628f2fe47ea3b2e
+        with:
+          name: docker-image
+
+      - name: Load approved image
+        run: docker load -i image.tar
+
+      - name: Log in to GitHub Container Registry
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io \
+            -u "$GITHUB_ACTOR" --password-stdin
+
+      - name: Publish approved image
+        id: publish
+        run: |
+          IMAGE="ghcr.io/${GITHUB_REPOSITORY,,}"
+
+          docker tag ia462-final:${GITHUB_SHA} \
+            "$IMAGE:${GITHUB_SHA}"
+
+          docker push "$IMAGE:${GITHUB_SHA}"
+
+          REFERENCE=$(docker image inspect "$IMAGE:${GITHUB_SHA}" \
+            --format '{{range .RepoDigests}}{{println .}}{{end}}' \
+            | grep "^${IMAGE}@sha256:" | head -n 1)
+
+          test -n "$REFERENCE"
+
+          DIGEST="${REFERENCE##*@}"
+
+          echo "image-name=$IMAGE" >> "$GITHUB_OUTPUT"
+          echo "digest=$DIGEST" >> "$GITHUB_OUTPUT"
+
+          echo "Published image: $REFERENCE"
+
+      - name: Install Cosign
+        uses: sigstore/cosign-installer@7e8b541eb2e61bf99390e1afd4be13a184e9ebc5
+        with:
+          cosign-release: 'v2.6.2'
+
+      - name: Keyless image signing
+        env:
+          IMAGE: ${{ steps.publish.outputs.image-name }}
+          DIGEST: ${{ steps.publish.outputs.digest }}
+        run: |
+          cosign sign --yes "$IMAGE@$DIGEST"
+
+      - name: Verify keyless signature
+        env:
+          IMAGE: ${{ steps.publish.outputs.image-name }}
+          DIGEST: ${{ steps.publish.outputs.digest }}
+        run: |
+          set -o pipefail
+
+          cosign verify \
+            --certificate-identity "https://github.com/${GITHUB_REPOSITORY}/.github/workflows/security-pipeline.yml@refs/heads/main" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$IMAGE@$DIGEST" 2>&1 | tee cosign-verification.txt
+
+      - name: Upload signature verification evidence
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        with:
+          name: cosign-verification
+          path: cosign-verification.txt
+
+  provenance:
+    name: Generate Build Provenance (SLSA)
+    runs-on: ubuntu-latest
+    needs: sign
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+      attestations: write
+
+    steps:
+      - name: Log in to GitHub Container Registry
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io \
+            -u "$GITHUB_ACTOR" --password-stdin
+
+      - name: Generate provenance attestation
+        id: attest
+        uses: actions/attest-build-provenance@977bb373ede98d70efdf65b84cb5f73e068dcc2a
+        with:
+          subject-name: ${{ needs.sign.outputs.image-name }}
+          subject-digest: ${{ needs.sign.outputs.digest }}
+          push-to-registry: true
+
+      - name: Save attestation bundle
+        env:
+          BUNDLE_PATH: ${{ steps.attest.outputs.bundle-path }}
+        run: |
+          mkdir -p attestations
+          jq -c . "$BUNDLE_PATH" \
+            > attestations/ia462-final.intoto.jsonl
+
+      - name: Upload provenance attestation
+        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        with:
+          name: slsa-provenance
+          path: attestations/ia462-final.intoto.jsonl
