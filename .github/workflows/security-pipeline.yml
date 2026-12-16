@@ -43,7 +43,7 @@ jobs:
           docker save ia462-final:${GITHUB_SHA} -o image.tar
 
       - name: Upload image
-        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: docker-image
           path: image.tar
@@ -85,7 +85,7 @@ jobs:
 
       - name: Upload vulnerability report
         if: always()
-        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: trivy-results
           path: trivy-results.txt
@@ -123,7 +123,7 @@ jobs:
           upload-release-assets: false
 
       - name: Upload SBOM files
-        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: sbom
           path: |
@@ -163,7 +163,7 @@ jobs:
 
       - name: Upload dependency audit reports
         if: always()
-        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: pip-audit-results
           path: |
@@ -249,7 +249,7 @@ jobs:
             "$IMAGE@$DIGEST" 2>&1 | tee cosign-verification.txt
 
       - name: Upload signature verification evidence
-        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: cosign-verification
           path: cosign-verification.txt
@@ -291,7 +291,7 @@ jobs:
             > attestations/ia462-final.intoto.jsonl
 
       - name: Upload provenance attestation
-        uses: actions/upload-artifact@65462800fd760344b1a7b4382951275a0abb4808
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: slsa-provenance
           path: attestations/ia462-final.intoto.jsonl
